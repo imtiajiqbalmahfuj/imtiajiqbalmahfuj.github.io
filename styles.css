@@ -1014,6 +1014,15 @@ html.has-cursor-invert, html.has-cursor-invert * { cursor: none !important; }
   border-radius: 50%; background: #fff;
   transition: transform .35s var(--ease-liquid);
 }
+/* Tiny "+" marking the click point. Black inside the "difference" blend shows the
+   page unchanged, so it reads opposite to the circle. It sits on ::after, which is
+   never scaled, so it keeps its size while the circle grows or shrinks. */
+.cursor-invert::after {
+  content: ""; position: absolute; left: -2.5px; top: -2.5px; width: 5px; height: 5px;
+  background:
+    linear-gradient(#000, #000) center / 5px 1px no-repeat,
+    linear-gradient(#000, #000) center / 1px 5px no-repeat;
+}
 .cursor-invert.is-visible { opacity: 1; }
 .cursor-invert.is-hover::before { transform: scale(2.2); }
 .cursor-invert.is-down::before { transform: scale(.7); }
