@@ -808,9 +808,9 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
         date:"2026",
         venue:"<b>Mahfuj, I. I.*</b>, Tamim, N. F., Mulla, M. A. R., Ashrafi, H., Sarker, D., & Roy, S.<br> <i>Discover Geoscience <b>(Springer Nature)</b></i>.", 
         type:"Peer-Reviewed Journal Articles",
-        cite:"",  // <--- Add this field to enable Cite button
+        cite:"https://doi.org/10.1007/s44288-026-00872-0",  // <--- Add this field to enable Cite button
         cert: "",
-        details: "https://www.researchsquare.com/article/rs-10607643/latest" // Add paper link when available
+        details: "https://www.researchgate.net/publication/419619668_Assessing_agrarian_moisture_sensitivity_in_the_barind_tract_using_a_PCA-weighted_geospatial_framework?_sg%5B0%5D=BqCncc1lEz76bAw3cVZtqV-evsi59Vt2Le5_AjdXG7YMIhw-EX34XgGAxOVKSxRKsSn9yk7M-jyFzMXKVO9EYMjNzdfG1RCZXF_pDrGB.w90kSITlQXG7BfUv3snXNyjgrzHVbqOibKxiqky3FxApopryGQLrZcOQxwVW-XB8elGfFvTQdbaylo6picb69w&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoicHJvZmlsZSIsInBvc2l0aW9uIjoicGFnZUNvbnRlbnQiLCJzdWJQYWdlIjoicmVzZWFyY2gifX0" // Add paper link when available
       },
       {
         title:"Assessing the socioecological shocks of infrastructure-driven roadside deforestation using a participatory GIS approach framed by Panarchy theory",
