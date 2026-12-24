@@ -1061,7 +1061,7 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
         date: "" 
       },
       {
-        title: "<b>QS World University Rankings & Institutional Data Team</b><br>Rajshahi University of Engineering & Technology (RUET)<br>- Collaborated with faculty leadership to formulate and document strategic initiatives aimed at elevating the university's QS ranking.<br>- Proposed actionable solutions and frameworks focusing on institutional data optimization, research bibliometrics, and performance benchmarking.",
+        title: "<b>QS World University Rankings & Institutional Data Team</b><br>Rajshahi University of Engineering & Technology (RUET)<br>Member<br>- Collaborated with faculty leadership to formulate and document strategic initiatives aimed at elevating the university's QS ranking.<br>- Proposed actionable solutions and frameworks focusing on institutional data optimization, research bibliometrics, and performance benchmarking.",
         tags: ["Institutional Service", "Strategy & Policy"],
         link: "",
         cert: "",
