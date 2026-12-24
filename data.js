@@ -1074,6 +1074,14 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
 
   blogs: [
     {
+      id: "26008",
+      title: "Three days of research, conversations and sea air in Cox's Bazar at IEEE ICCIT 2026",
+      tags: ["Achievements"],
+      date: "December 18, 2026",
+      image: "https://raw.githubusercontent.com/imtiajiqbalmahfuj/imtiajiqbal-portfolio/refs/heads/main/Blogs/26008.jpeg", 
+      link: "https://imtiajiqbalmahfuj.github.io/portfolio/Blogs/26008_IEEE_ICCIT.html" 
+    },
+    {
       id: "26007",
       title: "My First Citation: A Milestone in Geospatial Research",
       tags: ["Achievements"],
@@ -1214,6 +1222,13 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
 
 
   media: [
+    {
+      title: "Featured by Kaler Kantho, NTV, SATV, BD World 24, Chattogram 24 and other outlets at IEEE ICCIT 2026",
+      link: "https://imtiajiqbalmahfuj.github.io/portfolio/Featured%20On/26002.html",
+      image: "https://raw.githubusercontent.com/imtiajiqbalmahfuj/imtiajiqbal-portfolio/refs/heads/main/Featured%20On/26002.jpg", // Direct link to an image
+      date: "December, 2026",
+      tags: ["Event"]
+    },
     {
       title: "Workshop on '𝐆𝐞𝐭𝐭𝐢𝐧𝐠 𝐒𝐭𝐚𝐫𝐭𝐞𝐝 𝐰𝐢𝐭𝐡 𝐆𝐈𝐒, 𝐑𝐞𝐦𝐨𝐭𝐞 𝐒𝐞𝐧𝐬𝐢𝐧𝐠 𝐚𝐧𝐝 𝐌𝐨𝐝𝐞𝐫𝐧 𝐆𝐞𝐨𝐬𝐩𝐚𝐭𝐢𝐚𝐥 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲'",
       link: "https://www.facebook.com/share/p/1F3ycwSRqg/",
