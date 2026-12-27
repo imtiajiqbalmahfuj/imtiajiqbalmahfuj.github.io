@@ -1078,7 +1078,7 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
       title: "Second place at RUET's SDG Research Poster Competition 2026!",
       tags: ["Achievements"],
       date: "December 27, 2026",
-      image: "https://raw.githubusercontent.com/imtiajiqbalmahfuj/imtiajiqbal-portfolio/refs/heads/main/Blogs/26009.jpeg", 
+      image: "https://raw.githubusercontent.com/imtiajiqbalmahfuj/imtiajiqbal-portfolio/refs/heads/main/Blogs/26009.jpg", 
       link: "https://imtiajiqbalmahfuj.github.io/portfolio/Blogs/26009.html" 
     },
     {
