@@ -872,7 +872,7 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
         venue:"<b>Mahfuj, I. I.*</b>, Tamim, N. F., Gourab, M. B., Nipun, M. W. H., & Hasan, J.<br> <i>29th IEEE International Conference on Computer and Information Technology (IEEE ICCIT), Cox’s Bazar, Bangladesh</i>. <b>IEEE.</b>", 
         type:"Peer-Reviewed Conference Proceedings & Presentations",
         cite:"",  // <--- Add this field to enable Cite button
-        cert: "",
+        cert: "https://drive.google.com/file/d/1dkoKYz8JGer5syy7jQPfAt0je3il6t-X/view?usp=drive_link",
         details: "" // Add paper link when available
       },
       {
@@ -881,7 +881,7 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
         venue:"<b>Mahfuj, I. I.*</b>, Tamim, N. F., Mulla, M. A. R., Nur, S., Adib, J. I., & Mim, S. O.<br> <i>29th IEEE International Conference on Computer and Information Technology (IEEE ICCIT), Cox’s Bazar, Bangladesh</i>. <b>IEEE.</b>", 
         type:"Peer-Reviewed Conference Proceedings & Presentations",
         cite:"",  // <--- Add this field to enable Cite button
-        cert: "",
+        cert: "https://drive.google.com/file/d/1gNwV2lyyjiinTBGoQiymXGpjWIsBT1wz/view?usp=drive_link",
         details: "" // Add paper link when available
       },
       {
@@ -1002,20 +1002,26 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
 
 
   achievements: {
-    // 1. Fellowships & Research Grants (Combined with Awards)
+    // 1. Fellowships & Research Grants
     fellowships: [
+      { title:"<b>Research Fellow, UG Student Research Project Grant</b> (BDT 50,000)<br>University Grants Commission (UGC) of Bangladesh, through RUET<br><u>Project:</u> Predicting Compound Drought-Heatwave Risk and Proposing Community-Driven Cold Island Networks in the Barind Tract Using Machine Learning and STGNN", tags:["Research Grant","Fellowship"], link:"https://imtiajiqbalmahfuj.github.io/portfolio/Blogs/26010_UG_Research_Grant.html", cert:"", date:"July 2026 - June 2027 <br> Rajshahi, Bangladesh", featured: true },
       {
-        title: "<b>Grant Awardee & Phase 2 Finalist (Pilot Implementation)</b> ($99)<br>IUT Micromobility Challenge 2026 — Islamic University of Technology (IUT)<br><u>Project:</u> Formalised E-Rickshaw Stands and Safety Registration: A Last-Mile Micromobility Intervention for the Mirpur-10–Mirpur-12 Corridor, DNCC<br>- Awarded seed grant funding and technical implementation support for practical deployment and pilot demonstration.",
+        title: "<b>Grant Awardee (Pilot Implementation)</b> (BDT 10,000)<br>IUT Micromobility Challenge 2026 — Islamic University of Technology (IUT)<br><u>Project:</u> Formalised E-Rickshaw Stands and Safety Registration: A Last-Mile Micromobility Intervention for Mirpur-10 & 12 Corridor, DNCC<br>- Awarded an implementation grant to pilot formalised e-rickshaw stands and safety registration for safer, better-organised last-mile travel.",
         tags: ["Research Grant", "Pilot Implementation"],
         link: "https://lnkd.in/p/grGWwFhe", 
         cert: "",
         date: "September 2026 - December 2026<br> Dhaka, Bangladesh",
         featured: true
-      },
-      { title:"Awarded <b>2nd place</b> at 'Youth's Thought in Sustainable Urban Planning - 2025' ($60)<br> <u>Awarded by:</u> Urban Development Directorate (UDD), <br> Ministry of Housing and Public Work, Government of the People's Republic of Bangladesh <br> <u>Project Title:</u> The Economic Utilization of the Karnaphuli Tunnel with a Balanced Approach to Economic Growth and Ecological Preservation ", tags:["Award"], cert:"https://drive.google.com/file/d/1qa5tKswPKRd8hHw_OqSdBYDdT8r1zg89/view", date:"May 2025 <br> Dhaka, Bangladesh", featured: true },
+      }
+    ],
+
+    // 1b. Honors & Awards
+    awards: [
+      { title:"<b>2nd Place</b>, SDG Research Poster Competition (BDT 5,000)<br> <u>Awarded by:</u> Rajshahi University of Engineering & Technology (RUET)", tags:["Award"], link:"https://imtiajiqbalmahfuj.github.io/portfolio/Blogs/26009.html", cert:"https://drive.google.com/file/d/1DeSuO7Rk1PYYdkOHA8PL3etXVpG9sioM/view?usp=drive_link", date:"December 2026 <br> Rajshahi, Bangladesh", featured: true },
+      { title:"Awarded <b>2nd place</b> at 'Youth's Thought in Sustainable Urban Planning - 2025' (BDT 7,500)<br> <u>Awarded by:</u> Urban Development Directorate (UDD), <br> Ministry of Housing and Public Works, Government of the People's Republic of Bangladesh <br> <u>Project Title:</u> The Economic Utilization of the Karnaphuli Tunnel with a Balanced Approach to Economic Growth and Ecological Preservation ", tags:["Award"], cert:"https://drive.google.com/file/d/1qa5tKswPKRd8hHw_OqSdBYDdT8r1zg89/view", date:"May 2025 <br> Dhaka, Bangladesh", featured: true },
       { title:"<b>Top 10 Finalist</b> at 'Innovative Ideas Presentation competition - 2024' <br> <u>Awarded by:</u> Bangladesh Institute of Planners (BIP) <br> <u>Project Title:</u> Revolutionizing Waste Management in Rajshahi City Corporation: A Technological Solution for Enhanced Recycling and Community Engagement", tags:["Award"], link:"https://www.linkedin.com/posts/imtiajiqbalmahfuj_excited-to-share-that-we-were-shortlisted-activity-7268896507947343872-a74m?utm_source=share&utm_medium=member_desktop&rcm=ACoAAETCC3UBjMNBwycvXEm57I2FBEXCxvdKcM0", date:"December 2024 <br> Dhaka, Bangladesh", featured: true }
     ],
-    
+
     // 2. Leadership & Volunteering Experience
     volunteering:[
       { title:"<b>President — RUET GIS Club</b> <br> Rajshahi University of Engineering & Technology <br> - Organized “GEOPLAN 1.0,” the nation's largest GIS-based event, recognized by Esri, featured in mainstream media.  <br> - Mentored and trained 200+ undergraduate students in GIS, Remote Sensing, and geospatial software applications.  <br> - Designed & developed RUET GIS Club official website. ", tags:["Leadership"], link:"https://ruetgisclub.github.io/member.html?slug=imtiaj-iqbal-mahfuj", cert:"", date:"July 2026 - Present <br> Rajshahi, Bangladesh ", featured: true },
@@ -1073,6 +1079,14 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
 
 
   blogs: [
+    {
+      id: "26010",
+      title: "My first research fellowship: RUET Undergraduate Student Research Project",
+      tags: ["Achievements"],
+      date: "December 26, 2026",
+      image: "https://raw.githubusercontent.com/imtiajiqbalmahfuj/imtiajiqbal-portfolio/refs/heads/main/Blogs/26010.jpeg",
+      link: "https://imtiajiqbalmahfuj.github.io/portfolio/Blogs/26010_UG_Research_Grant.html"
+    },
     {
       id: "26009",
       title: "Second place at RUET's SDG Research Poster Competition 2026!",
@@ -1230,6 +1244,13 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
 
 
   media: [
+    {
+      title: "RUET undergraduates receive research projects for the first time (The Daily Campus)",
+      link: "https://thedailycampus.com/engineering-university/289483",
+      image: "https://raw.githubusercontent.com/imtiajiqbalmahfuj/imtiajiqbal-portfolio/refs/heads/main/Featured%20On/26003.jpg",
+      date: "December, 2026",
+      tags: ["News"]
+    },
     {
       title: "Featured by Kaler Kantho, NTV, SATV, BD World 24, Chattogram 24 and other outlets at IEEE ICCIT 2026",
       link: "https://imtiajiqbalmahfuj.github.io/portfolio/Featured%20On/26002.html",

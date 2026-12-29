@@ -172,7 +172,8 @@ function mountNavigation() {
 
     const achvs = window.SITE.achievements || {};
     const achvLinks = [
-      { id: 'fellowships', label: 'Fellowships, Awards & Research Grants', data: achvs.fellowships },
+      { id: 'fellowships', label: 'Fellowships & Research Grants', data: achvs.fellowships },
+      { id: 'awards', label: 'Honors & Awards', data: achvs.awards },
       { id: 'volunteer', label: 'Leadership & Volunteering', data: achvs.volunteering },
       { id: 'licenses', label: 'License & Certifications', data: achvs.licenses },
       { id: 'workshops', label: 'Workshops & Invited Talks', data: achvs.workshops },
@@ -879,7 +880,8 @@ function mountAchvPreview(){
   if(!A) return;
 
   const sections = [
-    {id:'fellowships', title:'Fellowships, Awards & Research Grants', list: A.fellowships, icon:'award'},
+    {id:'fellowships', title:'Fellowships & Research Grants', list: A.fellowships, icon:'graduation-cap'},
+    {id:'awards', title:'Honors & Awards', list: A.awards, icon:'award'},
     {id:'volunteer', title:'Leadership & Volunteering Experience', list: A.volunteering, icon:'users'},
     {id:'licenses', title:'License & Certifications', list: A.licenses, icon:'shield-check'},
     {id:'workshops', title:'Workshops & Invited Talks', list: A.workshops, icon:'presentation'},
