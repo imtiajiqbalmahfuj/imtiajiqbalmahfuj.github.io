@@ -44,14 +44,13 @@ window.SITE = {
   ],
 
   about: {
-      bio: `I am Imtiaj Iqbal (Mahfuj) (He/Him), a final-year undergraduate researcher and aspiring <b>Geospatial Data Scientist</b> pursuing a Bachelor of Urban & Regional Planning at <b>Rajshahi University of Engineering & Technology (RUET)</b>.
-My journey into this field didn't start with algorithms; it started with the land. Witnessing the compound drought-heatwave hazards in the Barind Tract exposed a critical gap in traditional urban planning: we cannot build resilient communities using static tools in a rapidly changing climate. This realization drove me to bridge the gap between <b>urban analytics and advanced machine learning</b>.
-Today, my research focuses on transforming raw Earth observation data into explainable, actionable intelligence. I design <b>GeoAI frameworks</b>, utilizing <b>Google Earth Engine, Python, GeoAI, and ML/DL</b> to model complex environmental dynamics and predict cascading disaster risks before they happen.
-My work is anchored in both rigorous methodology and real-world application:
-<b>Academic Impact:</b> I have developed explainable machine learning models to map flash drought susceptibility and predict transport network failures, leading to peer-reviewed publications in high-impact journals (<b>Elsevier Q1</b>) and 8+ global conference proceedings.
-<b>Industry Application:</b> During my internship with <b>Nippon Koei</b> (Japan’s #1 international engineering consultancy), I challenged myself to scale these spatial insights by supporting the development of national <b>Transit-Oriented Development (TOD)</b> policies across Bangladesh through advanced GIS analytics.
-<b>Community Leadership:</b> Beyond research, I serve as President of the <b>RUET GIS Club</b>, where I organized the Esri-recognized "GEOPLAN 1.0" and mentored 200+ students in geospatial technologies.
-Research is rarely a straight line, but I thrive on the iterative process of refining hypotheses and debugging complex spatial models. As I look toward my April 2027 graduation, I am actively seeking a <b>fully funded MS/PhD position</b> (with a Research or Teaching Assistantship) for the <b>Fall 2027 intake</b> in Geography, Geoinformatics, or Environmental Science. I aim to collaborate with forward-thinking faculty to build computationally robust, GeoAI-driven models that advance academic literature and equip policymakers to mitigate global disaster risks.`,
+      bio: `<span style="display:block;text-align:left;padding:12px 16px;margin-bottom:16px;border-left:4px solid #0f766e;border-radius:10px;background:#ecfdf5;color:#0f172a;font-weight:600">Seeking a fully funded MS/PhD (Research or Teaching Assistantship) for Fall 2028 in Geography, Geoinformatics or Environmental Science.</span>
+<b>What happens when drought and heat strike the same land at once, and can we see it coming?</b> That question, raised by the Barind Tract of northwestern Bangladesh, drives my work. I am Imtiaj Iqbal (Mahfuj) (He/Him), a final-year Urban & Regional Planning undergraduate at <b>Rajshahi University of Engineering & Technology (RUET)</b> and an aspiring <b>Geospatial Data Scientist</b>.
+<br><br>Planning taught me how communities are organised; the Barind showed me that static tools cannot protect them in a changing climate. So I turned to <b>Earth observation and GeoAI</b>, using Google Earth Engine, Python and explainable machine learning to turn satellite data into evidence planners can act on.
+<br><br><b>Research:</b> 3 peer-reviewed journal articles (<b>Springer Nature, Elsevier</b>) and 12 conference papers and posters, spanning drought, urban heat, flood hazard, transport resilience and urban planning. As a <b>UGC-funded Research Fellow</b>, I am now predicting compound drought-heatwave risk with machine learning and spatio-temporal graph neural networks.
+<br><br><b>Practice:</b> At <b>Nippon Koei</b>, Japan’s leading international engineering consultancy, I used spatial analysis to support <b>Transit-Oriented Development</b> policy and guidelines along mass transit corridors.
+<br><br><b>Leadership:</b> As President of the <b>RUET GIS Club</b>, I organized the Esri-recognized "GEOPLAN 1.0" and mentored 200+ students in geospatial technologies.
+<br><br><b>What's next:</b> I want to build reliable, explainable GeoAI models of compound climate hazards, with faculty who care about both rigorous methods and real decisions. I graduate in April 2027 and am looking to begin graduate study in Fall 2028.`,
       location: "Rajshahi, Bangladesh"
   },
 
@@ -133,10 +132,10 @@ Research is rarely a straight line, but I thrive on the iterative process of ref
   },
 
   counters: [
-    { value: 9, label: "Publications" },
+    { value: 15, label: "Publications" },
     { value: 3, label: "Years of Experience" },
     { value: 7, label: "Major Projects" },
-    { value: 15000, label: "Linkedin Followers" }
+    { value: 16000, label: "Linkedin Followers" }
   ],
 
 

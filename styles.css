@@ -1031,3 +1031,6 @@ html.has-cursor-invert, html.has-cursor-invert * { cursor: none !important; }
   .cursor-invert { display: none; }
   html.has-cursor-invert, html.has-cursor-invert * { cursor: auto !important; }
 }
+
+/* Black text on the glass number boxes */
+body:not(.magic-mode) #aboutCounters .card .count-up, body:not(.magic-mode) #aboutCounters .card .count-up + div { color: #000 !important; }
