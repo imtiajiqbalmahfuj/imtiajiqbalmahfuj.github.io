@@ -62,7 +62,7 @@ window.SITE = {
       location: "Rajshahi, Bangladesh",
       link: "https://www.ruet.ac.bd/",
       bullets: [
-        "<b><u>Thesis:</u></b> ARIDEX: An Explainable Machine Learning Framework Integrating Copulas and Causal Discovery to Forecast Compound Drought-Heatwave Hazards in Semi-Arid Bangladesh <br><i>ARIDEX = Attribution of Regime-shifting Interactions in Drought-heat EXtremes</i>",
+        "<b><u>Thesis:</u></b> Predicting Compound Drought-Heatwave Risk and Proposing Cold Island Networks in Drought-Prone North-Western Bangladesh Using Optimized Machine Learning and STGNN",
         "<u>Relevant coursework:</u> GIS and Remote sensing, Environmental Planning and Management, Operations Research & System Analysis, Natural Hazards and Disaster Management, Water Resources Planning, Programming Techniques, Statistics for Planners, Urban & Regional Planning, Transportation Planning, Landscape Planning, Participatory Rural Appraisal, Housing & Real Estate, Project Management and Evaluation",
         "Class Representative (January 2023 - September 2024)"
     ]

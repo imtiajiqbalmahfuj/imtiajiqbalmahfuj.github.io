@@ -1034,3 +1034,11 @@ html.has-cursor-invert, html.has-cursor-invert * { cursor: none !important; }
 
 /* Black text on the glass number boxes */
 body:not(.magic-mode) #aboutCounters .card .count-up, body:not(.magic-mode) #aboutCounters .card .count-up + div { color: #000 !important; }
+
+/* Keep the number boxes glassy on phones and tablets too */
+@media (hover: none), (max-width: 768px) {
+  body:not(.magic-mode) #aboutCounters .card {
+    background-color: rgba(255, 255, 255, .45) !important;
+    backdrop-filter: blur(12px) saturate(160%) !important; -webkit-backdrop-filter: blur(12px) saturate(160%) !important;
+  }
+}
